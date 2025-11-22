@@ -1,0 +1,23 @@
+@import "../variables";
+
+.footer-custom {
+  background-color: $primary-color;
+  color: $bg-dark; // negro sólido
+  padding: 1.5rem 0;
+  text-align: center;
+  margin-top: auto;
+  font-weight: 500;
+
+  // Brillo neón suave
+  text-shadow: 0 0 5px $accent-color;
+
+  p, small {
+    margin: 0;
+  }
+
+  small {
+    display: block;
+    font-size: 0.9rem;
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,46 @@
+@import "../variables";
+
+@mixin transform($value) {
+  -webkit-transform: $value;
+  -moz-transform: $value;
+  -ms-transform: $value;
+  transform: $value;
+}
+
+form {
+  background-color: $bg-light; // Fondo negro suave
+  color: $page-text;           // Texto neón
+  padding: 2rem;
+  border-radius: 0.5rem;
+  @include transition(all 0.3s);
+
+  input,
+  textarea {
+    background-color: $bg-dark;
+    color: $page-text;
+    border: 1px solid $secondary-color;
+    @include transition(border-color 0.3s);
+
+    &:focus {
+      border-color: $primary-color;
+      @include box-shadow(0 0 5px rgba(57, 255, 20, 0.6)); // sombra verde neón
+      outline: none;
+    }
+  }
+
+  button {
+    background-color: $secondary-color;
+    color: $text-dark; // texto negro
+    border: 1px solid $secondary-color;
+
+    @include transition(all 0.2s);
+    @include transform(scale(1));
+
+    &:hover {
+      @include transform(scale(1.05));
+      background-color: $primary-color;
+      border-color: $primary-color;
+      color: $text-dark;
+    }
+  }
+}

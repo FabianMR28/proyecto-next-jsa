@@ -1,0 +1,45 @@
+@import "../variables";
+
+.home-page {
+  color: $primary-color; // texto general en verde neón
+}
+
+// Título principal
+.neon-title {
+  color: $primary-color;
+  text-shadow: 0 0 10px $primary-color, 0 0 20px $primary-color;
+}
+
+// Texto secundario
+.neon-text {
+  color: $secondary-color;
+}
+
+// Botón principal neon
+.neon-btn {
+  background-color: $primary-color !important;
+  color: #000 !important;
+  border: 2px solid $primary-color;
+  transition: 0.25s ease-in-out;
+
+  &:hover {
+    box-shadow: 0 0 15px $primary-color;
+    transform: scale(1.05);
+  }
+}
+
+// Tarjetas neon
+.neon-card {
+  padding: 1.5rem;
+  background-color: $bg-light;
+  border: 1px solid $primary-color;
+  border-radius: 12px;
+  transition: 0.3s ease-in-out;
+  color: $primary-color;
+  text-shadow: 0 0 5px $primary-color;
+
+  &:hover {
+    box-shadow: 0 0 15px $primary-color;
+    transform: translateY(-5px);
+  }
+}

@@ -1,0 +1,39 @@
+@import "../variables";
+
+.navbar {
+  font-family: $font-family-base;
+  background-color: $primary-color !important; // verde neón
+  color: $text-dark !important; // texto negro
+
+  .navbar-brand {
+    font-weight: bold;
+    color: $text-dark !important; // ahora sí negro
+    @include transition(color 0.3s);
+
+    &:hover {
+      color: $bg-dark !important; // negro sólido al pasar
+      text-shadow: 0 0 8px $accent-color; // brillo neón
+    }
+  }
+
+  .nav-link {
+    color: $text-dark !important; // texto negro
+    margin-left: 1rem;
+    font-weight: 500;
+    @include transition(all 0.3s);
+
+    &:hover {
+      color: $bg-dark !important; // hover negro fuerte
+      transform: scale(1.1);
+      text-shadow: 0 0 8px $accent-color;
+    }
+  }
+
+  .badge {
+    font-size: 0.8rem;
+    background-color: $accent-color !important; // neón
+    color: $bg-dark !important; // negro
+    font-weight: bold;
+    box-shadow: 0 0 6px $accent-color;
+  }
+}

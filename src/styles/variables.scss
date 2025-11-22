@@ -1,0 +1,48 @@
+// Variables globales
+
+// 🎨 Colores principales
+$primary-color: #3CB371;   // MediumSeaGreen
+$secondary-color: #2E8B57; // SeaGreen más oscuro
+$accent-color: #66CDAA;    // MediumAquamarine
+
+
+// 🎨 Colores de texto
+$text-dark: #272626;       // Negro
+$text-light: #272626;      // Blanco
+$page-text: #336533;       // Texto estilo neón para el cuerpo
+
+// 🎨 Fondos
+$bg-light: #272626;        // Negro suave
+$bg-dark: #272626;         // Negro sólido
+$page-bg: #000000;         // Fondo general de la página
+
+// 📱 Breakpoints
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;
+
+// 🔤 Tipografía
+$font-family-base: "Arial", sans-serif;
+$font-size-base: 1rem;
+
+// 🧩 Mixins
+@mixin transition($props...) {
+  -webkit-transition: $props;
+  -moz-transition: $props;
+  -o-transition: $props;
+  transition: $props;
+}
+
+@mixin box-shadow($shadow...) {
+  -webkit-box-shadow: $shadow;
+  -moz-box-shadow: $shadow;
+  box-shadow: $shadow;
+}
+
+@mixin border-radius($radius) {
+  -webkit-border-radius: $radius;
+  -moz-border-radius: $radius;
+  border-radius: $radius;
+}
